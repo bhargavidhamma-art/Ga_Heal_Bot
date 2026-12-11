@@ -40,3 +40,5 @@ Designed circuit, wrote firmware, implemented state machine, tested and debugged
 1. Open code/GaHeal_Bot.ino in Arduino IDE
 2. Select Board: ESP32 Dev Module
 3. Upload and open Serial Monitor at 115200 baud
+
+  
